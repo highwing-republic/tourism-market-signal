@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T11:32:20+09:00",
+  "generated_at": "2026-12-30T09:51:36+09:00",
   "sources": {
     "jnto_visitors": {
       "source_name": "JNTO「訪日外客統計」",
@@ -9,17 +9,17 @@
       "reference_period": "2026-11",
       "published_date": "2026-12-16",
       "release_type": "推計値・暫定値を含む時系列表",
-      "retrieved_at": "2026-12-29T11:32:20+09:00"
+      "retrieved_at": "2026-12-30T09:51:36+09:00"
     },
     "lodging_statistics": {
       "source_name": "観光庁「宿泊旅行統計調査」",
       "source_url": "https://www.mlit.go.jp/kankocho/tokei_hakusyo/shukuhakutokei.html",
-      "excel_url": "https://www.mlit.go.jp/kankocho/content/002048264.xlsx",
-      "reference_period": "2026-09",
-      "published_date": "2026-11-30",
+      "excel_url": "https://www.mlit.go.jp/kankocho/content/002052217.xlsx",
+      "reference_period": "2026-10",
+      "published_date": "2026-12-24",
       "release_type": "第2次速報",
       "survey_scope": "客室数20室以上の施設",
-      "retrieved_at": "2026-12-29T11:32:20+09:00"
+      "retrieved_at": "2026-12-30T09:51:36+09:00"
     },
     "inbound_consumption": {
       "source_name": "観光庁「インバウンド消費動向調査」",
@@ -39,19 +39,19 @@
       "source_key": "jnto_visitors"
     },
     "foreign_guest_nights": {
-      "value": 10194170,
+      "value": 14171410,
       "unit": "人泊",
       "yoy_pct": null,
       "source_key": "lodging_statistics"
     },
     "total_guest_nights_12m": {
-      "value": 633668550,
+      "value": 631832030,
       "unit": "人泊",
-      "yoy_pct": -3.3227,
+      "yoy_pct": -3.628,
       "source_key": "lodging_statistics"
     },
     "occupancy_rate": {
-      "value": 60.9,
+      "value": 60.8,
       "unit": "%",
       "yoy_pct": null,
       "source_key": "lodging_statistics"
