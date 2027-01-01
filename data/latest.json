@@ -1,8 +1,8 @@
 {
   "schema_version": 4,
   "title": "観光株シグナル / Tourism Market Signal",
-  "report_date": "2026-12-31",
-  "generated_at": "2026-12-31T09:33:19+09:00",
+  "report_date": "2027-01-01",
+  "generated_at": "2027-01-01T09:50:52+09:00",
   "timezone": "Asia/Tokyo",
   "methodology": {
     "scheduled_retrieval_time_jst": "04:30",
@@ -10,13 +10,13 @@
   },
   "model": "gemini-2.5-flash",
   "analysis_status": "complete",
-  "analysis_completed_at": "2026-12-31T00:33:19+00:00",
+  "analysis_completed_at": "2027-01-01T00:50:52+00:00",
   "research_targets": [
-    "9616.T",
-    "9021.T",
-    "4343.T",
     "8237.T",
-    "6191.T"
+    "6191.T",
+    "4343.T",
+    "9616.T",
+    "9202.T"
   ],
   "data_quality": {
     "configured_stocks": 50,
@@ -31,12 +31,12 @@
       "unit": "円",
       "digits": 2,
       "status": "ok",
-      "as_of_date": "2026-12-29",
-      "close": 60755.8086,
-      "return_1d_pct": 1.3488,
-      "return_5d_pct": -0.4225,
-      "return_20d_pct": 0.6627,
-      "retrieved_at": "2026-12-31T00:33:00+00:00"
+      "as_of_date": "2026-12-30",
+      "close": 61060.4609,
+      "return_1d_pct": 0.5014,
+      "return_5d_pct": 1.435,
+      "return_20d_pct": 0.7054,
+      "retrieved_at": "2027-01-01T00:50:32+00:00"
     },
     "^GSPC": {
       "ticker": "^GSPC",
@@ -45,12 +45,12 @@
       "unit": "ポイント",
       "digits": 2,
       "status": "ok",
-      "as_of_date": "2026-12-30",
-      "close": 7331.4399,
-      "return_1d_pct": -0.838,
-      "return_5d_pct": 0.1827,
-      "return_20d_pct": -0.9827,
-      "retrieved_at": "2026-12-31T00:33:00+00:00"
+      "as_of_date": "2026-12-31",
+      "close": 7265.6099,
+      "return_1d_pct": -0.8979,
+      "return_5d_pct": -1.5292,
+      "return_20d_pct": -1.8328,
+      "retrieved_at": "2027-01-01T00:50:32+00:00"
     },
     "^IXIC": {
       "ticker": "^IXIC",
@@ -59,12 +59,12 @@
       "unit": "ポイント",
       "digits": 2,
       "status": "ok",
-      "as_of_date": "2026-12-30",
-      "close": 24729.8184,
-      "return_1d_pct": -0.8282,
-      "return_5d_pct": -0.0653,
-      "return_20d_pct": -0.2832,
-      "retrieved_at": "2026-12-31T00:33:00+00:00"
+      "as_of_date": "2026-12-31",
+      "close": 24493.168,
+      "return_1d_pct": -0.957,
+      "return_5d_pct": -2.1407,
+      "return_20d_pct": -0.7932,
+      "retrieved_at": "2027-01-01T00:50:32+00:00"
     },
     "^VIX": {
       "ticker": "^VIX",
@@ -73,12 +73,12 @@
       "unit": "ポイント",
       "digits": 2,
       "status": "ok",
-      "as_of_date": "2026-12-30",
-      "close": 16.82,
-      "return_1d_pct": 8.1672,
-      "return_5d_pct": -3.0548,
-      "return_20d_pct": -12.6687,
-      "retrieved_at": "2026-12-31T00:33:00+00:00"
+      "as_of_date": "2026-12-31",
+      "close": 17.69,
+      "return_1d_pct": 5.1724,
+      "return_5d_pct": 12.8189,
+      "return_20d_pct": -3.7541,
+      "retrieved_at": "2027-01-01T00:50:32+00:00"
     },
     "JPY=X": {
       "ticker": "JPY=X",
@@ -87,12 +87,12 @@
       "unit": "円/米ドル",
       "digits": 2,
       "status": "ok",
-      "as_of_date": "2026-12-30",
-      "close": 162.736,
-      "return_1d_pct": 0.0941,
-      "return_5d_pct": 0.6457,
-      "return_20d_pct": 1.9579,
-      "retrieved_at": "2026-12-31T00:33:00+00:00"
+      "as_of_date": "2026-12-31",
+      "close": 162.427,
+      "return_1d_pct": -0.1899,
+      "return_5d_pct": 0.5062,
+      "return_20d_pct": 1.0684,
+      "retrieved_at": "2027-01-01T00:50:32+00:00"
     },
     "CL=F": {
       "ticker": "CL=F",
@@ -101,12 +101,12 @@
       "unit": "米ドル/バレル",
       "digits": 2,
       "status": "ok",
-      "as_of_date": "2026-12-30",
-      "close": 77.24,
-      "return_1d_pct": -2.1411,
-      "return_5d_pct": -8.4183,
-      "return_20d_pct": -10.6122,
-      "retrieved_at": "2026-12-31T00:33:00+00:00"
+      "as_of_date": "2026-12-31",
+      "close": 80.64,
+      "return_1d_pct": 5.605,
+      "return_5d_pct": -0.7996,
+      "return_20d_pct": -7.2997,
+      "retrieved_at": "2027-01-01T00:50:32+00:00"
     },
     "DAL": {
       "ticker": "DAL",
@@ -115,12 +115,12 @@
       "unit": "米ドル",
       "digits": 2,
       "status": "ok",
-      "as_of_date": "2026-12-30",
-      "close": 84.47,
-      "return_1d_pct": 1.5997,
-      "return_5d_pct": 2.6492,
-      "return_20d_pct": 1.4898,
-      "retrieved_at": "2026-12-31T00:33:00+00:00"
+      "as_of_date": "2026-12-31",
+      "close": 81.71,
+      "return_1d_pct": -3.2674,
+      "return_5d_pct": -2.2608,
+      "return_20d_pct": -1.209,
+      "retrieved_at": "2027-01-01T00:50:32+00:00"
     },
     "UAL": {
       "ticker": "UAL",
@@ -129,12 +129,12 @@
       "unit": "米ドル",
       "digits": 2,
       "status": "ok",
-      "as_of_date": "2026-12-30",
-      "close": 109.94,
-      "return_1d_pct": 1.9095,
-      "return_5d_pct": 4.6948,
-      "return_20d_pct": 2.5751,
-      "retrieved_at": "2026-12-31T00:33:00+00:00"
+      "as_of_date": "2026-12-31",
+      "close": 105.31,
+      "return_1d_pct": -4.2114,
+      "return_5d_pct": -1.8546,
+      "return_20d_pct": -1.5702,
+      "retrieved_at": "2027-01-01T00:50:32+00:00"
     },
     "AAL": {
       "ticker": "AAL",
@@ -143,12 +143,12 @@
       "unit": "米ドル",
       "digits": 2,
       "status": "ok",
-      "as_of_date": "2026-12-30",
-      "close": 12.37,
-      "return_1d_pct": 1.6434,
-      "return_5d_pct": 2.8263,
-      "return_20d_pct": -1.7474,
-      "retrieved_at": "2026-12-31T00:33:00+00:00"
+      "as_of_date": "2026-12-31",
+      "close": 11.91,
+      "return_1d_pct": -3.7187,
+      "return_5d_pct": -3.013,
+      "return_20d_pct": -4.3373,
+      "retrieved_at": "2027-01-01T00:50:32+00:00"
     },
     "LUV": {
       "ticker": "LUV",
@@ -157,12 +157,12 @@
       "unit": "米ドル",
       "digits": 2,
       "status": "ok",
-      "as_of_date": "2026-12-30",
-      "close": 43.76,
-      "return_1d_pct": 2.2191,
-      "return_5d_pct": 5.573,
-      "return_20d_pct": -5.4247,
-      "retrieved_at": "2026-12-31T00:33:00+00:00"
+      "as_of_date": "2026-12-31",
+      "close": 42.09,
+      "return_1d_pct": -3.8163,
+      "return_5d_pct": -2.139,
+      "return_20d_pct": -9.0143,
+      "retrieved_at": "2027-01-01T00:50:32+00:00"
     },
     "BA": {
       "ticker": "BA",
@@ -171,30 +171,30 @@
       "unit": "米ドル",
       "digits": 2,
       "status": "ok",
-      "as_of_date": "2026-12-30",
-      "close": 160.59,
-      "return_1d_pct": -0.1741,
-      "return_5d_pct": -0.2671,
-      "return_20d_pct": -7.4783,
-      "retrieved_at": "2026-12-31T00:33:00+00:00"
+      "as_of_date": "2026-12-31",
+      "close": 158.98,
+      "return_1d_pct": -1.0026,
+      "return_5d_pct": -1.3711,
+      "return_20d_pct": -8.0509,
+      "retrieved_at": "2027-01-01T00:50:32+00:00"
     }
   },
   "market_wind": {
     "methodology_version": "1.0.0",
-    "calculated_for": "2026-12-31",
+    "calculated_for": "2027-01-01",
     "overall_summary": "短期は追い風、中期は追い風、長期は追い風です。",
     "horizons": {
       "short": {
         "label": "短期",
         "period": "1〜2週間",
-        "score": 43.6,
+        "score": 30.2,
         "state": "tailwind",
         "state_label": "追い風",
         "confidence": 75,
         "confidence_label": "中",
-        "market_basis_date": "2026-12-30",
+        "market_basis_date": "2026-12-31",
         "coverage": 100,
-        "summary": "日経平均の5日騰落が重荷になる一方、5日上昇銘柄の広がりが下支えしています。",
+        "summary": "VIXの上昇が重荷になる一方、5日上昇銘柄の広がりが下支えしています。",
         "positive_factors": [
           {
             "indicator": "positive_5d_share",
@@ -206,24 +206,24 @@
             "contribution": 17.3
           },
           {
-            "indicator": "oil_5d",
-            "label": "原油価格の上昇",
-            "raw_value": -8.418,
-            "unit": "%",
-            "normalized": 56.1,
-            "weight": 15.0,
-            "contribution": 8.4
+            "indicator": "above_ma20_share",
+            "label": "MA20上回り銘柄の広がり",
+            "raw_value": 0.72,
+            "unit": "比率",
+            "normalized": 73.3,
+            "weight": 10.0,
+            "contribution": 7.3
           }
         ],
         "negative_factors": [
           {
-            "indicator": "nikkei_5d",
-            "label": "日経平均の5日騰落",
-            "raw_value": -0.422,
+            "indicator": "vix_5d",
+            "label": "VIXの上昇",
+            "raw_value": 12.819,
             "unit": "%",
-            "normalized": -8.4,
-            "weight": 10.0,
-            "contribution": -0.8
+            "normalized": -51.3,
+            "weight": 15.0,
+            "contribution": -7.7
           }
         ],
         "missing_indicators": []
@@ -236,7 +236,7 @@
         "state_label": "追い風",
         "confidence": 72,
         "confidence_label": "中",
-        "market_basis_date": "2026-12-30",
+        "market_basis_date": "2026-12-31",
         "coverage": 95,
         "summary": "延べ宿泊者数の12か月比較が重荷になる一方、MA20上回り銘柄の広がりが下支えしています。",
         "positive_factors": [
@@ -280,7 +280,7 @@
         "state_label": "追い風",
         "confidence": 66,
         "confidence_label": "中",
-        "market_basis_date": "2026-12-30",
+        "market_basis_date": "2026-12-31",
         "coverage": 82,
         "summary": "延べ宿泊者数の12か月比較が重荷になる一方、60日上昇銘柄の広がりが下支えしています。",
         "positive_factors": [
@@ -321,7 +321,7 @@
     },
     "public_statistics": {
       "schema_version": 1,
-      "generated_at": "2026-12-31T09:33:00+09:00",
+      "generated_at": "2027-01-01T09:50:33+09:00",
       "sources": {
         "jnto_visitors": {
           "source_name": "JNTO「訪日外客統計」",
@@ -330,7 +330,7 @@
           "reference_period": "2026-11",
           "published_date": "2026-12-16",
           "release_type": "推計値・暫定値を含む時系列表",
-          "retrieved_at": "2026-12-31T09:33:00+09:00"
+          "retrieved_at": "2027-01-01T09:50:33+09:00"
         },
         "lodging_statistics": {
           "source_name": "観光庁「宿泊旅行統計調査」",
@@ -340,7 +340,7 @@
           "published_date": "2026-12-24",
           "release_type": "第2次速報",
           "survey_scope": "客室数20室以上の施設",
-          "retrieved_at": "2026-12-31T09:33:00+09:00"
+          "retrieved_at": "2027-01-01T09:50:33+09:00"
         },
         "inbound_consumption": {
           "source_name": "観光庁「インバウンド消費動向調査」",
@@ -456,47 +456,48 @@
       "rank": 1,
       "previous_rank": 1,
       "rank_change": 0,
-      "attention_change": 3.1,
-      "change_score": 14.65,
+      "attention_change": 0.0,
+      "change_score": 10.0,
       "signals": [
         "20日高値を更新"
       ],
-      "priority_score": 72.85,
-      "retrieved_at": "2026-12-31T00:32:54+00:00",
+      "priority_score": 71.46,
+      "retrieved_at": "2027-01-01T00:50:28+00:00",
       "analysis": {
         "ticker": "8237.T",
         "company_name": "松屋",
-        "summary": "2026年12月30日時点でアテンションスコア97.8、ランキング1位を維持。RSIは70.52で短期過熱状態にある。",
-        "why_research_today": "2026年12月30日時点において、インバウンド関連ウエイトが5と高く、株価が20日高値を更新するなど強いモメンタムを示しているため、追加調査対象として適している。",
+        "summary": "2026年12月30日時点でアテンションスコア97.8、ランキング1位を維持し、20日高値を更新するなど強い上昇トレンドを示す百貨店銘柄。",
+        "why_research_today": "2026年12月30日時点でランキング1位かつインバウンド関連のウェイトが5と非常に高く、1日リターンが6.7797%、60日リターンが78.0499%と急ピッチで上昇しているため。",
         "inbound_relevance_score": 5,
-        "inbound_relevance_reason": "インバウンド関連ウエイトが5に設定されており、訪日外国人向け売上の影響度が大きいため。",
+        "inbound_relevance_reason": "インバウンドウェイトが最高値の5に設定されており、訪日外国人観光客による売上期待が強く反映されるため。",
         "positive_factors": [
           {
-            "title": "20日高値更新と株価モメンタム",
-            "description": "2026年12月30日時点で20日高値を更新し、1日リターンが6.7797%、60日リターンが78.0499%と強い上昇トレンドにある。",
+            "title": "株価指数の強力な上昇トレンド",
+            "description": "2026年12月30日時点で20日リターンが25.5814%、60日リターンが78.0499%に達し、20日高値を更新している。",
             "factor_type": "fact",
             "impact": "positive",
             "evidence_fields": [
-              "return_1d_pct",
+              "return_20d_pct",
               "return_60d_pct",
               "signals"
             ]
           },
           {
-            "title": "高水準のアテンションスコアとランキング",
-            "description": "アテンションスコアが97.8、ランキングが1位であり、市場の注目度が極めて高い。",
+            "title": "高いアテンションスコアとランキング",
+            "description": "アテンションスコアが97.8で、前回から変わらずランキング1位を維持している。",
             "factor_type": "fact",
             "impact": "positive",
             "evidence_fields": [
               "attention_score",
-              "rank"
+              "rank",
+              "previous_rank"
             ]
           }
         ],
         "negative_factors": [
           {
             "title": "RSIによる短期過熱シグナル",
-            "description": "2026年12月30日時点のRSI14が70.52であり、短期的な過熱状態が示されている。",
+            "description": "2026年12月30日時点のRSI14が70.52と70を超えており、短期的な過熱状態にある。",
             "factor_type": "fact",
             "impact": "negative",
             "evidence_fields": [
@@ -505,52 +506,51 @@
             ]
           },
           {
-            "title": "移動平均線からの上方乖離",
-            "description": "20日移動平均線から16.3632%、60日移動平均線から35.7547%上方乖離しており、短期的な調整リスクが存在する。",
-            "factor_type": "interpretation",
+            "title": "高ボラティリティによる変動リスク",
+            "description": "20日ボラティリティが64.2969%と高く、急激な価格変動に対する一般リスクが存在する。",
+            "factor_type": "general_risk",
             "impact": "negative",
             "evidence_fields": [
-              "distance_ma20_pct",
-              "distance_ma60_pct"
+              "volatility20_pct"
             ]
           }
         ],
         "scenarios": [
           {
             "name": "bull",
-            "description": "強いインバウンド需要と高い市場関心が継続し、高値圏での推移を維持するシナリオ。",
+            "description": "強い買い意欲と高いインバウンド期待を背景に、高値更新のモメンタムが持続するシナリオ。",
             "conditions": [
-              "アテンションスコアの高水準維持",
-              "インバウンド関連の追い風継続"
+              "アテンションスコアと高ランキングの維持",
+              "インバウンド関連の買い手優位な環境の継続"
             ]
           },
           {
             "name": "base",
-            "description": "短期的な過熱感から利益確定売りが入り、移動平均線に向けて株価が一旦落ち着くシナリオ。",
+            "description": "短期的な過熱感から利益確定売りが入り、株価が移動平均線に向けて調整や横ばいの推移を見せるシナリオ。",
             "conditions": [
-              "RSI過熱状態に起因する売りの発生",
-              "小幅な値動きへの移行"
+              "RSI70.52の過熱感に伴う短期的な利食い",
+              "移動平均線からの乖離率の調整"
             ]
           },
           {
             "name": "bear",
-            "description": "急激な上昇の反動や外部市場の悪化により、大幅な調整局面入りするシナリオ。",
+            "description": "ボラティリティの高さが意識され、急ピッチで上昇した反動から急速な調整局面に移行するシナリオ。",
             "conditions": [
-              "移動平均線からの急速な収束",
-              "外部リスク要因の顕在化"
+              "ボラティリティ20.2969%水準での荒い値動き",
+              "市場全体のセンチメント悪化"
             ]
           }
         ],
         "counter_arguments": [
-          "ランキング1位およびアテンションスコア97.8という高い注目度は示されているものの、短期的な過熱感が利益確定売りを誘発する可能性があり、現在の勢いが持続するかは慎重に見極める必要がある。"
+          "RSIが70.52で過熱状態にあるため、足元の急上昇が必ずしも中長期の持続的な業績改善を裏付けるものではないという指摘があり得る。",
+          "60日リターンが78.0499%に達しているため、材料の出尽くしによる下振れリスクが懸念される。"
         ],
         "additional_data_needed": [
-          "直近の月次売上高データ",
-          "訪日外国人客数の詳細な客単価動向"
+          "月次売上高における免税売上（訪日外国人向け）の具体的な実績値",
+          "インバウンド関連コストや仕入価格への為替影響の詳細データ"
         ],
         "warnings": [
-          "RSIが70.52と70を超えており、短期過熱状態にある点に注意してください。",
-          "本分析は調査優先度を示すものであり、将来の利益や値動きを保証するものではありません。"
+          "本分析は調査優先度を示すものであり、利益や値動きを保証するものではありません。"
         ],
         "conclusion": "new_research_candidate",
         "confidence": "high"
@@ -592,45 +592,48 @@
       "rank": 2,
       "previous_rank": 2,
       "rank_change": 0,
-      "attention_change": 2.5,
-      "change_score": 13.75,
+      "attention_change": 0.0,
+      "change_score": 10.0,
       "signals": [
         "20日高値を更新"
       ],
-      "priority_score": 71.39,
-      "retrieved_at": "2026-12-31T00:32:57+00:00",
+      "priority_score": 70.27,
+      "retrieved_at": "2027-01-01T00:50:31+00:00",
       "analysis": {
         "ticker": "6191.T",
         "company_name": "エアトリ",
-        "summary": "2026年12月30日時点、20日高値を更新し短期過熱圏にある旅行・OTA関連銘柄。株価は上昇基調を継続中。",
-        "why_research_today": "2026年12月30日時点において、20日高値を更新し、RSI(14)が76.67と70超の短期過熱状態にあるため、追加調査対象として選定しました。",
+        "summary": "2026年12月30日時点でRSIが76.67と短期過熱状態にあり、20日高値更新や20日騰落率+27.36%と強い値上がりを見せている旅行・OTA関連銘柄。",
+        "why_research_today": "2026年12月30日時点において、ランキング2位、アテンションスコア96.1を記録し、20日高値更新やRSI76.67の過熱感を示すなど動意づいているため。",
         "inbound_relevance_score": 4,
-        "inbound_relevance_reason": "旅行・OTAカテゴリーに属し、インバウンド関連のウエイトが4と高いため。",
+        "inbound_relevance_reason": "インバウンドウェイトが4と高く、旅行・OTAカテゴリに属しているため、インバウンド関連動向との関連性が高い。",
         "positive_factors": [
           {
-            "title": "20日高値更新と強含みのリターン",
-            "description": "2026年12月30日時点で20日高値を更新し、直近20日リターンが27.3585%など高い水準にあること。",
+            "title": "20日高値更新とモメンタムの強さ",
+            "description": "2026年12月30日時点で20日高値を更新し、20日騰落率が+27.36%、60日騰落率が+37.01%と上昇トレンドにある。",
             "factor_type": "fact",
             "impact": "positive",
             "evidence_fields": [
-              "signals",
-              "return_20d_pct"
+              "return_20d_pct",
+              "return_60d_pct",
+              "signals"
             ]
           },
           {
-            "title": "高いアテンションスコア",
-            "description": "アテンションスコアが96.1と市場の関心が集まっていること。",
+            "title": "出来高と注目度の高まり",
+            "description": "出来高比率が1.502であり、アテンションスコア96.1、ランキング2位と市場からの関心が集まっている。",
             "factor_type": "fact",
             "impact": "positive",
             "evidence_fields": [
-              "attention_score"
+              "volume_ratio",
+              "attention_score",
+              "rank"
             ]
           }
         ],
         "negative_factors": [
           {
-            "title": "RSIによる短期過熱状態",
-            "description": "RSI(14)が76.67と70超を示しており、短期過熱状態にあること。",
+            "title": "短期的な過熱感（RSI高水準）",
+            "description": "2026年12月30日時点のRSI14が76.67と70を超えており、短期過熱状態にある。",
             "factor_type": "fact",
             "impact": "negative",
             "evidence_fields": [
@@ -639,53 +642,52 @@
             ]
           },
           {
-            "title": "ドル円変動の影響",
-            "description": "2026年12月30日時点のドル円が162.736円/米ドルとなっており、一般論として円安は輸入・燃料コストにマイナスとなり得るリスクがあること。",
-            "factor_type": "general_risk",
+            "title": "移動平均線からの乖離",
+            "description": "20日移動平均線からの乖離率が+14.17%、60日移動平均線からの乖離率が+28.8%と上方乖離が大きく、調整リスクへの留意が必要。",
+            "factor_type": "interpretation",
             "impact": "negative",
             "evidence_fields": [
-              "external_drivers"
+              "distance_ma20_pct",
+              "distance_ma60_pct"
             ]
           }
         ],
         "scenarios": [
           {
             "name": "bull",
-            "description": "モメンタムが持続し、インバウンド需要の継続や高水準の市場関心を背景に株価上昇が継続するシナリオ。",
+            "description": "強いモメンタムと高い注目度を背景に、上昇トレンドが継続するシナリオ。",
             "conditions": [
-              "アテンションスコアや売買高の維持",
-              "インバウンド関連の外部環境の好転"
+              "出来高を伴った商いが維持されること",
+              "インバウンド関連の外部環境が好意的に作用すること"
             ]
           },
           {
             "name": "base",
-            "description": "短期的な過熱感から利益確定売りが入り、移動平均線や各支持線に向けて株価が一旦調整・横ばい推移するシナリオ。",
+            "description": "RSIが70超の過熱状態および移動平均線からの乖離から、一時的な調整や高値圏での保ち合いに移行するシナリオ。",
             "conditions": [
-              "RSI 70超による過熱感の冷却",
-              "ボラティリティを伴った膠着相場"
+              "過熱感に起因する利益確定売りが優勢になること"
             ]
           },
           {
             "name": "bear",
-            "description": "過熱感の反動や外部市場の悪化に伴い、急激な調整・下落局面に移行するシナリオ。",
+            "description": "急速な急ピッチの上昇の反動やボラティリティ（20日ボラティリティ38.34%）の高まりにより、調整色が強まるシナリオ。",
             "conditions": [
-              "米株市場の下落などの外部環境悪化",
-              "利益確定売りの加速"
+              "買い手が不在となり出来高が急減すること",
+              "外部環境の悪化による影響を受けること"
             ]
           }
         ],
         "counter_arguments": [
-          "RSIが76.67と70を超えており短期過熱状態にあるため、高値掴みとなるリスクがある。"
+          "RSIが76.67と短期過熱状態にあるため、足元の急上昇に対する反落リスクを慎重に考慮する必要がある。"
         ],
         "additional_data_needed": [
-          "直近の決算短信および業績進捗状況",
-          "インバウンド関連の具体的な売上寄与度に関する詳細データ"
+          "業績進捗やインバウンド需要に関する直近の個別ファンダメンタルズ情報",
+          "詳細なセグメント別売上高の内訳データ"
         ],
         "warnings": [
-          "本情報は利益や値動きを保証するものではありません。",
-          "2026年12月30日時点のデータに基づく短期的な過熱感に注意してください。"
+          "本調査は2026年12月30日時点のデータに基づくものであり、利益や値動きを保証するものではありません。"
         ],
-        "conclusion": "new_research_candidate",
+        "conclusion": "caution",
         "confidence": "medium"
       }
     },
@@ -723,52 +725,51 @@
       "inbound_score": 60,
       "attention_score": 86.0,
       "rank": 3,
-      "previous_rank": 7,
-      "rank_change": 4,
-      "attention_change": 11.5,
-      "change_score": 42.25,
+      "previous_rank": 3,
+      "rank_change": 0,
+      "attention_change": 0.0,
+      "change_score": 15.0,
       "signals": [
-        "順位が4位上昇",
         "3日連続上昇",
         "20日高値を更新"
       ],
-      "priority_score": 72.88,
-      "retrieved_at": "2026-12-31T00:32:56+00:00",
+      "priority_score": 64.7,
+      "retrieved_at": "2027-01-01T00:50:30+00:00",
       "analysis": {
         "ticker": "4343.T",
         "company_name": "イオンファンタジー",
-        "summary": "2026-12-30時点において、順位上昇や20日高値更新など強気のモメンタムを示す一方、RSI14が73.7と短期過熱状態にあるレジャー・観光施設関連銘柄。",
-        "why_research_today": "2026-12-30基準日で前日比2.85%の上昇を記録し、ランキングが7位から3位へと4位上昇したほか、3日連続上昇や20日高値更新のシグナルが観測されているため。",
+        "summary": "2026年12月30日時点で20日高値を更新し、RSIは73.7と短期過熱状態にあるレジャー・観光施設銘柄です。",
+        "why_research_today": "2026年12月30日時点で20日高値を更新し、株価が急上昇している中でRSI14が73.7の短期過熱状態に達しているため、追加調査対象として選定しました。",
         "inbound_relevance_score": 3,
-        "inbound_relevance_reason": "カテゴリがレジャー・観光施設であり、インバウンド関連の重みが3と設定されているため、訪日外国人動向の影響を受ける可能性がある。",
+        "inbound_relevance_reason": "インバウンドウェイトが3に設定されており、訪日外国人観光客によるレジャー施設等の利用動向が一定の影響を持つ可能性があるため。",
         "positive_factors": [
           {
-            "title": "株価モメンタムの強さ",
-            "description": "2026-12-30時点で、20日リターンが22.89%、60日リターンが43.21%と高い上昇率を記録している。",
+            "title": "20日高値更新と株価の上昇",
+            "description": "2026年12月30日時点で20日高値を更新し、20日リターンが22.8896%、60日リターンが43.2085%と大幅な上昇を示している。",
             "factor_type": "fact",
             "impact": "positive",
             "evidence_fields": [
               "return_20d_pct",
-              "return_60d_pct"
+              "return_60d_pct",
+              "signals"
             ]
           },
           {
-            "title": "ランキングとシグナルの改善",
-            "description": "ランキングが前回の7位から3位へ上昇し、3日連続上昇や20日高値更新のシグナルが発生している。",
+            "title": "3日連続上昇トレンド",
+            "description": "3日連続上昇のシグナルが点灯しており、足元で買い優勢の展開となっている。",
             "factor_type": "fact",
             "impact": "positive",
             "evidence_fields": [
-              "rank",
-              "previous_rank",
-              "rank_change",
-              "signals"
+              "signals",
+              "return_1d_pct",
+              "return_5d_pct"
             ]
           }
         ],
         "negative_factors": [
           {
-            "title": "短期的な過熱感",
-            "description": "2026-12-30時点のRSI14が73.7となっており、短期過熱の状態にある。",
+            "title": "RSIによる短期過熱シグナル",
+            "description": "2026年12月30日時点のRSI14が73.7と70を超えており、短期的な過熱状態にある。",
             "factor_type": "fact",
             "impact": "negative",
             "evidence_fields": [
@@ -777,54 +778,58 @@
             ]
           },
           {
-            "title": "移動平均線からの乖離",
-            "description": "20日移動平均線からの乖離率が9.89%、60日移動平均線からの乖離率が24.01%と大きく上方乖離している。",
-            "factor_type": "fact",
+            "title": "ボラティリティと移動平均線からの乖離",
+            "description": "20日ボラティリティが33.4311%であり、20日移動平均線からの乖離率が9.8853%、60日移動平均線からの乖離率が24.0076%と高水準にあるため、高値警戒感が生じる可能性がある。",
+            "factor_type": "interpretation",
             "impact": "negative",
             "evidence_fields": [
               "distance_ma20_pct",
-              "distance_ma60_pct"
+              "distance_ma60_pct",
+              "volatility20_pct"
             ]
           }
         ],
         "scenarios": [
           {
             "name": "bull",
-            "description": "強いモメンタムが維持され、高値圏での推移やさらなる上昇が継続するシナリオ。",
+            "description": "過熱感や移動平均線からの上方乖離を維持したまま、強い上昇モメンタムが継続するシナリオ。",
             "conditions": [
-              "買われ過ぎの状態を維持したまま商いを伴う上昇が継続すること",
-              "外部環境の安定"
+              "出来高の伴った買い意欲の持続",
+              "インバウンド関連の外部環境の好転"
             ]
           },
           {
             "name": "base",
-            "description": "急速な上昇に対する短期的な調整や、移動平均線近辺までの自律調整を挟むシナリオ。",
+            "description": "急ピッチな上昇が一服し、移動平均線近辺での調整や値固めの動きに入るシナリオ。",
             "conditions": [
-              "RSI過熱感に伴う利益確定売りの発生",
-              "横ばいまたは緩やかな推移への移行"
+              "RSI高止まりによる利食い売りの発生",
+              "レンジ内での推移"
             ]
           },
           {
             "name": "bear",
-            "description": "過熱感の反動やボラティリティの上昇により、急激な下落に転じるシナリオ。",
+            "description": "短期的な過熱感からの反動安により、急速な調整局面入りとなるシナリオ。",
             "conditions": [
-              "外部市場の悪化やリスクオフ",
-              "移動平均線からの大幅な乖離の是正売り"
+              "急速な利益確定売りの強まり",
+              "市場全般のセンチメント悪化"
             ]
           }
         ],
         "counter_arguments": [
-          "定量的なランキング上昇や高値更新の一方で、RSI73.7による短期過熱や移動平均線からの大きな上方乖離があり、高値掴みリスクに留意が必要である。"
+          "直近の株価上昇や高値更新の勢いが強く、単なる過熱感だけでは下落トレンドへの転換を断定できない。",
+          "出来高比率（1.489）が1を超えており、市場の関心の高さが継続している可能性がある。"
         ],
         "additional_data_needed": [
-          "月次売上高データや訪日外国人の利用実績に関する詳細情報",
-          "インバウンド需要の実質的な業績寄与度を示す個別決算データ"
+          "直近の月次売上高データ",
+          "訪日外国人観光客向けの具体的な集客状況",
+          "店舗別の稼働率およびコスト動向"
         ],
         "warnings": [
-          "本分析は2026-12-30時点のデータに基づく調査優先度の検討であり、利益や将来の株価を保証するものではない。"
+          "RSI14が73.7と70超のため短期過熱状態にあります。",
+          "本結論は調査優先度を示すものであり、利益や値動きを保証するものではありません。"
         ],
-        "conclusion": "continue_monitoring",
-        "confidence": "high"
+        "conclusion": "new_research_candidate",
+        "confidence": "medium"
       }
     },
     {
@@ -861,13 +866,13 @@
       "inbound_score": 80,
       "attention_score": 84.4,
       "rank": 4,
-      "previous_rank": 3,
-      "rank_change": -1,
-      "attention_change": -4.8,
-      "change_score": 9.7,
+      "previous_rank": 4,
+      "rank_change": 0,
+      "attention_change": 0.0,
+      "change_score": 0.0,
       "signals": [],
-      "priority_score": 61.99,
-      "retrieved_at": "2026-12-31T00:32:51+00:00",
+      "priority_score": 59.08,
+      "retrieved_at": "2027-01-01T00:50:26+00:00",
       "analysis": null
     },
     {
@@ -904,53 +909,51 @@
       "inbound_score": 100,
       "attention_score": 83.5,
       "rank": 5,
-      "previous_rank": 11,
-      "rank_change": 6,
-      "attention_change": 12.1,
-      "change_score": 58.15,
+      "previous_rank": 5,
+      "rank_change": 0,
+      "attention_change": 0.0,
+      "change_score": 10.0,
       "signals": [
-        "今日初めてTOP10入り",
-        "順位が6位上昇",
         "20日高値を更新"
       ],
-      "priority_score": 75.89,
-      "retrieved_at": "2026-12-31T00:32:49+00:00",
+      "priority_score": 61.45,
+      "retrieved_at": "2027-01-01T00:50:24+00:00",
       "analysis": {
         "ticker": "9616.T",
         "company_name": "共立メンテナンス",
-        "summary": "共立メンテナンスは2026-12-30時点で20日高値を更新し、ランキングが6位上昇して初めてトップ10入りしたホテル・宿泊関連銘柄です。",
-        "why_research_today": "2026-12-30時点において、ランキングが6位上昇して初めてトップ10入りし、20日高値を更新したため追加調査候補として適しています。",
+        "summary": "2026年12月30日時点で株価は20日高値を更新し、60日騰落率+37.82%と強いモメンタムを維持。RSIは67.02と強気圏に位置している。",
+        "why_research_today": "2026年12月30日時点で注目度スコア83.5、ランキング5位を維持し、20日高値を更新するなどの強い値動きが見られたため、追加調査対象として選定した。",
         "inbound_relevance_score": 5,
-        "inbound_relevance_reason": "インバウンド重要度が5と非常に高く、ホテル・宿泊業としてインバウンド需要の動向が業績に直接影響を与えるため。",
+        "inbound_relevance_reason": "インバウンド関連ウェイトが5と高く、訪日観光客の動向や宿泊需要の変動による影響が大きいため。",
         "positive_factors": [
           {
-            "title": "ランキング上昇とトップ10初入り",
-            "description": "2026-12-30時点でランキングが前回の11位から5位へ6位上昇し、初めてトップ10入りを果たしました。",
+            "title": "20日高値の更新と高い株価モメンタム",
+            "description": "2026年12月30日時点で20日高値を更新し、20日騰落率は+6.35%、60日騰落率は+37.8165%と非常に強い上昇トレンドにある。",
             "factor_type": "fact",
             "impact": "positive",
             "evidence_fields": [
-              "rank",
-              "previous_rank",
-              "rank_change",
-              "signals"
+              "signals",
+              "return_20d_pct",
+              "return_60d_pct"
             ]
           },
           {
-            "title": "20日高値更新と株価の上昇トレンド",
-            "description": "2026-12-30時点の終値は4355.0円であり、20日高値を更新、60日リターンは37.8165%と大きく上昇しています。",
-            "factor_type": "fact",
+            "title": "テクニカル指標の強気継続",
+            "description": "RSIが67.02の強い状態を示しており、移動平均線に対しても20日線で+2.32%、60日線で+14.15%上方で推移している。",
+            "factor_type": "interpretation",
             "impact": "positive",
             "evidence_fields": [
-              "close",
-              "return_60d_pct",
-              "signals"
+              "rsi14",
+              "rsi_state",
+              "distance_ma20_pct",
+              "distance_ma60_pct"
             ]
           }
         ],
         "negative_factors": [
           {
-            "title": "RSIによる短期過熱感の警戒",
-            "description": "2026-12-30時点のRSI(14)は67.02と70には達していないものの「強い」状態にあり、短期的な過熱感への注意が必要です。",
+            "title": "短期的な過熱感の懸念",
+            "description": "RSIが67.02と70の直下に位置しており、急ピッチな上昇に伴う短期的な過熱感や利益確定売りのリスクが内包されている。",
             "factor_type": "interpretation",
             "impact": "negative",
             "evidence_fields": [
@@ -959,8 +962,8 @@
             ]
           },
           {
-            "title": "為替変動に伴う輸入・燃料コストの懸念",
-            "description": "2026-12-30時点のドル円は162.736円の円安水準であり、訪日需要にはプラスになり得る一方、輸入や燃料コストの上昇要因となる一般リスクがあります。",
+            "title": "為替や外部環境変動による全般リスク",
+            "description": "ドル円が162.427円/米ドルと円安水準にあり、訪日需要のプラス面がある一方で輸入や燃料コスト等の負担増につながる一般的なリスクが存在する。",
             "factor_type": "general_risk",
             "impact": "negative",
             "evidence_fields": [
@@ -971,40 +974,42 @@
         "scenarios": [
           {
             "name": "bull",
-            "description": "インバウンド需要および国内宿泊需要の強さが継続し、株価のモメンタムを維持して高値圏での推移が続くシナリオ。",
+            "description": "インバウンド需要と好調な業績期待を背景に強いモメンタムが維持され、高値圏での推移や更なる上値を追う展開。",
             "conditions": [
-              "インバウンド需要の好調維持",
-              "良好な株価モメンタムの継続"
+              "インバウンド関連の好調な外部環境の維持",
+              "高水準な出来高と強気なテクニカル状態の継続"
             ]
           },
           {
             "name": "base",
-            "description": "短期的な過熱感をこなしつつ、現在の株価水準周辺で推移するシナリオ。",
+            "description": "短期的な過熱感や利益確定売りをこなしつつ、移動平均線近辺での底堅い値動きを維持する展開。",
             "conditions": [
-              "RSIの過熱感の冷却",
-              "市場全体の安定推移"
+              "急激なトレンド転換がないこと",
+              "移動平均線からの乖離率の調整が進むこと"
             ]
           },
           {
             "name": "bear",
-            "description": "短期的な過熱感からの調整売りに加え、コスト増の影響などが意識されて株価が下落するシナリオ。",
+            "description": "RSIの過熱感から利益確定売りが優勢となり、移動平均線や直近サポートラインへ向けて調整色が強まる展開。",
             "conditions": [
-              "利益確定売り優勢への転換",
-              "コスト負担増大の懸念台頭"
+              "外部市場の悪化やボラティリティの上昇",
+              "利益確定売りの急増"
             ]
           }
         ],
         "counter_arguments": [
-          "急激な株価上昇に伴う短期的な過熱感や利益確定売りのリスクがあり、単純な順位上昇だけで買いを正当化することはできない。"
+          "直近の株価上昇はすでに多くの好材料を織り込んでおり、さらなる上値余地が限定的である可能性",
+          "ランキング5位にとどまっており、上位の他銘柄と比較して特段の新規材料が不足している可能性"
         ],
         "additional_data_needed": [
-          "具体的な宿泊稼働率や客単価の直近データ",
-          "インバウンド顧客の具体的な比率や動向"
+          "共立メンテナンスの直近の四半期決算データおよび業績進捗率",
+          "ホテル事業における具体的な稼働率や客室単価の推移",
+          "インバウンド宿泊者数の詳細なセグメント別データ"
         ],
         "warnings": [
-          "本分析は調査優先度を示すものであり、利益や将来の株価水準を保証するものではありません。"
+          "本レポートは2026年12月30日時点のデータに基づく調査支援のためのものであり、将来の株価や利益を保証するものではありません。"
         ],
-        "conclusion": "new_research_candidate",
+        "conclusion": "continue_monitoring",
         "confidence": "medium"
       }
     },
@@ -1042,17 +1047,104 @@
       "inbound_score": 100,
       "attention_score": 81.5,
       "rank": 6,
-      "previous_rank": 10,
-      "rank_change": 4,
-      "attention_change": 9.6,
-      "change_score": 34.4,
+      "previous_rank": 6,
+      "rank_change": 0,
+      "attention_change": 0.0,
+      "change_score": 10.0,
       "signals": [
-        "順位が4位上昇",
         "20日高値を更新"
       ],
-      "priority_score": 67.37,
-      "retrieved_at": "2026-12-31T00:32:53+00:00",
-      "analysis": null
+      "priority_score": 60.05,
+      "retrieved_at": "2027-01-01T00:50:27+00:00",
+      "analysis": {
+        "ticker": "9202.T",
+        "company_name": "ANAホールディングス",
+        "summary": "2026年12月30日時点で20日高値を更新し、株価は上昇基調にある。RSI14は66.99と強い水準で推移する一方、WTI原油価格の上昇やドル安進行リスク等が確認され、インバウンド需要への貢献度を評価しつつ追加調査を行う。",
+        "why_research_today": "2026年12月30日時点で20日高値を更新し、直近20日間のリターンが10.03%と大きく上昇しているため、現在の株価モメンタムと外部環境の影響を確認するために追加調査を行う。",
+        "inbound_relevance_score": 5,
+        "inbound_relevance_reason": "インバウンド重要度ウエイトが5と設定されており、訪日外国人観光客による航空需要の恩恵を直接受けるため。",
+        "positive_factors": [
+          {
+            "title": "株価モメンタムの強さ",
+            "description": "2026年12月30日時点で20日高値を更新し、直近20日間のリターンが10.0273%、60日間のリターンが23.0377%と上昇トレンドにある。",
+            "factor_type": "fact",
+            "impact": "positive",
+            "evidence_fields": [
+              "stock.return_20d_pct",
+              "stock.return_60d_pct",
+              "stock.signals"
+            ]
+          },
+          {
+            "title": "移動平均線からの上方乖離",
+            "description": "20日移動平均線からの乖離率が5.0204%、60日移動平均線からの乖離率が12.4656%と、中短期の移動平均線を上回って推移している。",
+            "factor_type": "fact",
+            "impact": "positive",
+            "evidence_fields": [
+              "stock.distance_ma20_pct",
+              "stock.distance_ma60_pct"
+            ]
+          }
+        ],
+        "negative_factors": [
+          {
+            "title": "原油価格上昇によるコスト負担",
+            "description": "WTI原油が2026年12月31日時点で1日リターン5.605%と上昇しており、航空会社の燃料コスト増加につながる一般リスクがある。",
+            "factor_type": "general_risk",
+            "impact": "negative",
+            "evidence_fields": [
+              "external_drivers.CL=F"
+            ]
+          },
+          {
+            "title": "出来高の低調さ",
+            "description": "出来高比率が0.727と、足元の上昇に対して取引量がやや少ない状態にある。",
+            "factor_type": "fact",
+            "impact": "neutral",
+            "evidence_fields": [
+              "stock.volume_ratio"
+            ]
+          }
+        ],
+        "scenarios": [
+          {
+            "name": "bull",
+            "description": "強いインバウンド需要の継続と株価の上昇モメンタムが維持され、移動平均線の上方で推移するシナリオ。",
+            "conditions": [
+              "RSI14が過熱圏の手前で推移を続ける",
+              "ドル円などの外部環境が安定する"
+            ]
+          },
+          {
+            "name": "base",
+            "description": "20日高値更新後の達成感から、株価が移動平均線周辺で方向感を模索するシナリオ。",
+            "conditions": [
+              "出来高比率が低迷したまま横ばい推移となる",
+              "原油価格の上昇が一服する"
+            ]
+          },
+          {
+            "name": "bear",
+            "description": "燃料コストの増加や外部市場の下落影響を受け、株価が調整局面に入るシナリオ。",
+            "conditions": [
+              "WTI原油のさらなる上昇",
+              "米国の航空株安が日本市場の同業種にも影響を与える"
+            ]
+          }
+        ],
+        "counter_arguments": [
+          "attention_scoreが81.5と高い一方で出来高比率が0.727と低く、上値追いの勢いが継続するかについては慎重な見方も必要である。"
+        ],
+        "additional_data_needed": [
+          "最新の四半期決算における燃料ヘッジの状況",
+          "具体的な訪日旅客数の月次データ"
+        ],
+        "warnings": [
+          "本調査は2026年12月30日時点のデータに基づくものであり、将来の利益や株価の動きを保証するものではない。"
+        ],
+        "conclusion": "new_research_candidate",
+        "confidence": "medium"
+      }
     },
     {
       "ticker": "3287.T",
@@ -1088,15 +1180,13 @@
       "inbound_score": 100,
       "attention_score": 77.8,
       "rank": 7,
-      "previous_rank": 4,
-      "rank_change": -3,
-      "attention_change": -2.0,
-      "change_score": 10.5,
-      "signals": [
-        "順位が3位下落"
-      ],
-      "priority_score": 57.61,
-      "retrieved_at": "2026-12-31T00:32:51+00:00",
+      "previous_rank": 7,
+      "rank_change": 0,
+      "attention_change": 0.0,
+      "change_score": 0.0,
+      "signals": [],
+      "priority_score": 54.46,
+      "retrieved_at": "2027-01-01T00:50:26+00:00",
       "analysis": null
     },
     {
@@ -1133,119 +1223,17 @@
       "inbound_score": 80,
       "attention_score": 75.6,
       "rank": 8,
-      "previous_rank": 20,
-      "rank_change": 12,
-      "attention_change": 11.9,
-      "change_score": 72.85,
+      "previous_rank": 8,
+      "rank_change": 0,
+      "attention_change": 0.0,
+      "change_score": 15.0,
       "signals": [
-        "今日初めてTOP10入り",
-        "順位が12位上昇",
         "5日連続上昇",
         "20日高値を更新"
       ],
-      "priority_score": 74.77,
-      "retrieved_at": "2026-12-31T00:32:51+00:00",
-      "analysis": {
-        "ticker": "9021.T",
-        "company_name": "西日本旅客鉄道",
-        "summary": "2026-12-30時点において、西日本旅客鉄道は20日高値を更新し、5日連続上昇を記録。ランキングが12位上昇して8位となり、初めてTOP10入りを果たした鉄道・交通銘柄。",
-        "why_research_today": "2026-12-30時点でランキングが12位上昇して8位となり初めてTOP10入りしたこと、および5日連続上昇や20日高値更新といった強い価格動向が見られたため。",
-        "inbound_relevance_score": 4,
-        "inbound_relevance_reason": "インバウンド重要度ウェイトが4と高く、訪日観光客による鉄道利用や観光需要の取り込みが期待されるため。",
-        "positive_factors": [
-          {
-            "title": "5日連続上昇と20日高値更新",
-            "description": "2026-12-30時点で5日連続上昇を記録し、20日高値を更新している。",
-            "factor_type": "fact",
-            "impact": "positive",
-            "evidence_fields": [
-              "return_5d_pct",
-              "signals"
-            ]
-          },
-          {
-            "title": "ランキングの大幅上昇と初TOP10入り",
-            "description": "前回20位から12位上昇し、8位となって初めてTOP10入りした。",
-            "factor_type": "fact",
-            "impact": "positive",
-            "evidence_fields": [
-              "rank",
-              "previous_rank",
-              "rank_change",
-              "signals"
-            ]
-          },
-          {
-            "title": "インバウンド需要の恩恵期待",
-            "description": "インバウンド重要度ウェイトが4であり、インバウンド回復による業績押し上げ効果が意識されやすい。",
-            "factor_type": "interpretation",
-            "impact": "positive",
-            "evidence_fields": [
-              "inbound_weight"
-            ]
-          }
-        ],
-        "negative_factors": [
-          {
-            "title": "短期的な過熱感への警戒",
-            "description": "RSI14が64.73と強い状態を示しており、過熱感の手前にあるため短期的な調整リスクに留意が必要。",
-            "factor_type": "interpretation",
-            "impact": "negative",
-            "evidence_fields": [
-              "rsi14",
-              "rsi_state"
-            ]
-          },
-          {
-            "title": "円安進行に伴う一般リスク",
-            "description": "ドル円が162.736円と円安傾向にあり、訪日需要にはプラスとなる一方、輸入・燃料コストの増加を通じて利益を圧迫する一般リスクが存在する。",
-            "factor_type": "general_risk",
-            "impact": "negative",
-            "evidence_fields": [
-              "JPY=X"
-            ]
-          }
-        ],
-        "scenarios": [
-          {
-            "name": "bull",
-            "description": "インバウンド需要および好調な株価モメンタムが継続し、さらなる高値更新を目指すシナリオ。",
-            "conditions": [
-              "インバウンド需要の拡大が継続する",
-              "強い株価モメンタムが維持される"
-            ]
-          },
-          {
-            "name": "base",
-            "description": "株価が移動平均線近辺で推移し、利益確定売りをこなしつつも堅調さを維持するシナリオ。",
-            "conditions": [
-              "RSIの過熱感が徐々に和らぐ",
-              "外部環境に大きな変動がない"
-            ]
-          },
-          {
-            "name": "bear",
-            "description": "短期的な過熱感による利食い売りや燃料コスト増加の懸念から、株価が調整局面に入るシナリオ。",
-            "conditions": [
-              "短期的な過熱感から売りが強まる",
-              "燃料コストの増加が嫌気される"
-            ]
-          }
-        ],
-        "counter_arguments": [
-          "RSI14は64.73であり70を超えていないため、厳密な意味での短期過熱圏には達していないという見方もある。",
-          "出来高比率が0.827と1を下回っており、商いが薄い中で上昇しているため、買いの勢いが持続するか注意深く見る必要がある。"
-        ],
-        "additional_data_needed": [
-          "直近の訪日外国人旅客数および鉄道利用実績に関する定量データ",
-          "燃料費や資材高騰が利益率に与える具体的な影響額の開示資料"
-        ],
-        "warnings": [
-          "本調査は利益や値動きを保証するものではなく、2026-12-30時点の追加調査候補としての優先度を示すものです。"
-        ],
-        "conclusion": "new_research_candidate",
-        "confidence": "medium"
-      }
+      "priority_score": 57.42,
+      "retrieved_at": "2027-01-01T00:50:26+00:00",
+      "analysis": null
     },
     {
       "ticker": "8801.T",
@@ -1281,16 +1269,15 @@
       "inbound_score": 60,
       "attention_score": 74.7,
       "rank": 9,
-      "previous_rank": 5,
-      "rank_change": -4,
-      "attention_change": -4.9,
-      "change_score": 27.35,
+      "previous_rank": 9,
+      "rank_change": 0,
+      "attention_change": 0.0,
+      "change_score": 10.0,
       "signals": [
-        "順位が4位下落",
         "20日高値を更新"
       ],
-      "priority_score": 60.49,
-      "retrieved_at": "2026-12-31T00:32:54+00:00",
+      "priority_score": 55.29,
+      "retrieved_at": "2027-01-01T00:50:29+00:00",
       "analysis": null
     },
     {
@@ -1327,17 +1314,15 @@
       "inbound_score": 100,
       "attention_score": 74.7,
       "rank": 10,
-      "previous_rank": 13,
-      "rank_change": 3,
-      "attention_change": 6.3,
-      "change_score": 41.95,
+      "previous_rank": 10,
+      "rank_change": 0,
+      "attention_change": 0.0,
+      "change_score": 10.0,
       "signals": [
-        "今日初めてTOP10入り",
-        "順位が3位上昇",
         "20日高値を更新"
       ],
-      "priority_score": 64.88,
-      "retrieved_at": "2026-12-31T00:32:53+00:00",
+      "priority_score": 55.29,
+      "retrieved_at": "2027-01-01T00:50:27+00:00",
       "analysis": null
     },
     {
@@ -1374,17 +1359,16 @@
       "inbound_score": 60,
       "attention_score": 74.0,
       "rank": 11,
-      "previous_rank": 8,
-      "rank_change": -3,
-      "attention_change": 0.1,
-      "change_score": 22.65,
+      "previous_rank": 11,
+      "rank_change": 0,
+      "attention_change": 0.0,
+      "change_score": 15.0,
       "signals": [
-        "順位が3位下落",
         "3日連続上昇",
         "20日高値を更新"
       ],
-      "priority_score": 58.59,
-      "retrieved_at": "2026-12-31T00:32:55+00:00",
+      "priority_score": 56.3,
+      "retrieved_at": "2027-01-01T00:50:29+00:00",
       "analysis": null
     },
     {
@@ -1421,15 +1405,13 @@
       "inbound_score": 80,
       "attention_score": 72.9,
       "rank": 12,
-      "previous_rank": 6,
-      "rank_change": -6,
-      "attention_change": -3.7,
-      "change_score": 20.55,
-      "signals": [
-        "順位が6位下落"
-      ],
-      "priority_score": 57.2,
-      "retrieved_at": "2026-12-31T00:32:56+00:00",
+      "previous_rank": 12,
+      "rank_change": 0,
+      "attention_change": 0.0,
+      "change_score": 0.0,
+      "signals": [],
+      "priority_score": 51.03,
+      "retrieved_at": "2027-01-01T00:50:30+00:00",
       "analysis": null
     },
     {
@@ -1466,16 +1448,16 @@
       "inbound_score": 100,
       "attention_score": 71.3,
       "rank": 13,
-      "previous_rank": 14,
-      "rank_change": 1,
-      "attention_change": 3.0,
-      "change_score": 22.0,
+      "previous_rank": 13,
+      "rank_change": 0,
+      "attention_change": 0.0,
+      "change_score": 15.0,
       "signals": [
         "5日連続上昇",
         "20日高値を更新"
       ],
-      "priority_score": 56.51,
-      "retrieved_at": "2026-12-31T00:32:52+00:00",
+      "priority_score": 54.41,
+      "retrieved_at": "2027-01-01T00:50:27+00:00",
       "analysis": null
     },
     {
@@ -1512,17 +1494,16 @@
       "inbound_score": 40,
       "attention_score": 67.4,
       "rank": 14,
-      "previous_rank": 18,
-      "rank_change": 4,
-      "attention_change": 2.8,
-      "change_score": 29.2,
+      "previous_rank": 14,
+      "rank_change": 0,
+      "attention_change": 0.0,
+      "change_score": 15.0,
       "signals": [
-        "順位が4位上昇",
         "5日連続上昇",
         "20日高値を更新"
       ],
-      "priority_score": 55.94,
-      "retrieved_at": "2026-12-31T00:32:55+00:00",
+      "priority_score": 51.68,
+      "retrieved_at": "2027-01-01T00:50:29+00:00",
       "analysis": null
     },
     {
@@ -1559,15 +1540,13 @@
       "inbound_score": 80,
       "attention_score": 64.3,
       "rank": 15,
-      "previous_rank": 9,
-      "rank_change": -6,
-      "attention_change": -8.8,
-      "change_score": 28.2,
-      "signals": [
-        "順位が6位下落"
-      ],
-      "priority_score": 53.47,
-      "retrieved_at": "2026-12-31T00:32:55+00:00",
+      "previous_rank": 15,
+      "rank_change": 0,
+      "attention_change": 0.0,
+      "change_score": 0.0,
+      "signals": [],
+      "priority_score": 45.01,
+      "retrieved_at": "2027-01-01T00:50:29+00:00",
       "analysis": null
     },
     {
@@ -1604,13 +1583,13 @@
       "inbound_score": 80,
       "attention_score": 64.1,
       "rank": 16,
-      "previous_rank": 15,
-      "rank_change": -1,
-      "attention_change": -2.7,
-      "change_score": 6.55,
+      "previous_rank": 16,
+      "rank_change": 0,
+      "attention_change": 0.0,
+      "change_score": 0.0,
       "signals": [],
-      "priority_score": 46.83,
-      "retrieved_at": "2026-12-31T00:32:50+00:00",
+      "priority_score": 44.87,
+      "retrieved_at": "2027-01-01T00:50:25+00:00",
       "analysis": null
     },
     {
@@ -1647,16 +1626,15 @@
       "inbound_score": 80,
       "attention_score": 63.1,
       "rank": 17,
-      "previous_rank": 25,
-      "rank_change": 8,
-      "attention_change": 6.8,
-      "change_score": 40.2,
+      "previous_rank": 17,
+      "rank_change": 0,
+      "attention_change": 0.0,
+      "change_score": 10.0,
       "signals": [
-        "順位が8位上昇",
         "20日高値を更新"
       ],
-      "priority_score": 56.23,
-      "retrieved_at": "2026-12-31T00:32:51+00:00",
+      "priority_score": 47.17,
+      "retrieved_at": "2027-01-01T00:50:26+00:00",
       "analysis": null
     },
     {
@@ -1693,17 +1671,16 @@
       "inbound_score": 80,
       "attention_score": 62.1,
       "rank": 18,
-      "previous_rank": 22,
-      "rank_change": 4,
-      "attention_change": 0.9,
-      "change_score": 26.35,
+      "previous_rank": 18,
+      "rank_change": 0,
+      "attention_change": 0.0,
+      "change_score": 15.0,
       "signals": [
-        "順位が4位上昇",
         "3日連続上昇",
         "20日高値を更新"
       ],
-      "priority_score": 51.38,
-      "retrieved_at": "2026-12-31T00:32:52+00:00",
+      "priority_score": 47.97,
+      "retrieved_at": "2027-01-01T00:50:27+00:00",
       "analysis": null
     },
     {
@@ -1740,16 +1717,15 @@
       "inbound_score": 80,
       "attention_score": 62.0,
       "rank": 19,
-      "previous_rank": 16,
-      "rank_change": -3,
-      "attention_change": -4.6,
-      "change_score": 24.4,
+      "previous_rank": 19,
+      "rank_change": 0,
+      "attention_change": 0.0,
+      "change_score": 10.0,
       "signals": [
-        "順位が3位下落",
         "20日高値を更新"
       ],
-      "priority_score": 50.72,
-      "retrieved_at": "2026-12-31T00:32:52+00:00",
+      "priority_score": 46.4,
+      "retrieved_at": "2027-01-01T00:50:27+00:00",
       "analysis": null
     },
     {
@@ -1786,16 +1762,15 @@
       "inbound_score": 100,
       "attention_score": 61.0,
       "rank": 20,
-      "previous_rank": 17,
-      "rank_change": -3,
-      "attention_change": -4.8,
-      "change_score": 19.7,
+      "previous_rank": 20,
+      "rank_change": 0,
+      "attention_change": 0.0,
+      "change_score": 5.0,
       "signals": [
-        "順位が3位下落",
         "4日連続上昇"
       ],
-      "priority_score": 48.61,
-      "retrieved_at": "2026-12-31T00:32:50+00:00",
+      "priority_score": 44.2,
+      "retrieved_at": "2027-01-01T00:50:25+00:00",
       "analysis": null
     },
     {
@@ -1832,16 +1807,15 @@
       "inbound_score": 80,
       "attention_score": 61.0,
       "rank": 21,
-      "previous_rank": 29,
-      "rank_change": 8,
-      "attention_change": 11.0,
-      "change_score": 51.5,
+      "previous_rank": 21,
+      "rank_change": 0,
+      "attention_change": 0.0,
+      "change_score": 15.0,
       "signals": [
-        "順位が8位上昇",
         "20日移動平均を上抜け"
       ],
-      "priority_score": 58.15,
-      "retrieved_at": "2026-12-31T00:32:53+00:00",
+      "priority_score": 47.2,
+      "retrieved_at": "2027-01-01T00:50:27+00:00",
       "analysis": null
     },
     {
@@ -1878,16 +1852,15 @@
       "inbound_score": 80,
       "attention_score": 59.0,
       "rank": 22,
-      "previous_rank": 28,
-      "rank_change": 6,
-      "attention_change": 7.1,
-      "change_score": 35.65,
+      "previous_rank": 22,
+      "rank_change": 0,
+      "attention_change": 0.0,
+      "change_score": 10.0,
       "signals": [
-        "順位が6位上昇",
         "20日高値を更新"
       ],
-      "priority_score": 51.99,
-      "retrieved_at": "2026-12-31T00:32:52+00:00",
+      "priority_score": 44.3,
+      "retrieved_at": "2027-01-01T00:50:26+00:00",
       "analysis": null
     },
     {
@@ -1924,15 +1897,13 @@
       "inbound_score": 100,
       "attention_score": 58.6,
       "rank": 23,
-      "previous_rank": 12,
-      "rank_change": -11,
-      "attention_change": -9.9,
-      "change_score": 39.85,
-      "signals": [
-        "順位が11位下落"
-      ],
-      "priority_score": 52.97,
-      "retrieved_at": "2026-12-31T00:32:57+00:00",
+      "previous_rank": 23,
+      "rank_change": 0,
+      "attention_change": 0.0,
+      "change_score": 0.0,
+      "signals": [],
+      "priority_score": 41.02,
+      "retrieved_at": "2027-01-01T00:50:31+00:00",
       "analysis": null
     },
     {
@@ -1971,13 +1942,13 @@
       "rank": 24,
       "previous_rank": 24,
       "rank_change": 0,
-      "attention_change": 0.1,
-      "change_score": 5.15,
+      "attention_change": 0.0,
+      "change_score": 5.0,
       "signals": [
         "3日連続上昇"
       ],
-      "priority_score": 42.14,
-      "retrieved_at": "2026-12-31T00:32:52+00:00",
+      "priority_score": 42.1,
+      "retrieved_at": "2027-01-01T00:50:27+00:00",
       "analysis": null
     },
     {
@@ -2014,15 +1985,13 @@
       "inbound_score": 100,
       "attention_score": 54.9,
       "rank": 25,
-      "previous_rank": 19,
-      "rank_change": -6,
-      "attention_change": -9.4,
-      "change_score": 29.1,
-      "signals": [
-        "順位が6位下落"
-      ],
-      "priority_score": 47.16,
-      "retrieved_at": "2026-12-31T00:32:59+00:00",
+      "previous_rank": 25,
+      "rank_change": 0,
+      "attention_change": 0.0,
+      "change_score": 0.0,
+      "signals": [],
+      "priority_score": 38.43,
+      "retrieved_at": "2027-01-01T00:50:32+00:00",
       "analysis": null
     },
     {
@@ -2059,15 +2028,13 @@
       "inbound_score": 80,
       "attention_score": 54.8,
       "rank": 26,
-      "previous_rank": 23,
-      "rank_change": -3,
-      "attention_change": -5.9,
-      "change_score": 16.35,
-      "signals": [
-        "順位が3位下落"
-      ],
-      "priority_score": 43.26,
-      "retrieved_at": "2026-12-31T00:32:56+00:00",
+      "previous_rank": 26,
+      "rank_change": 0,
+      "attention_change": 0.0,
+      "change_score": 0.0,
+      "signals": [],
+      "priority_score": 38.36,
+      "retrieved_at": "2027-01-01T00:50:30+00:00",
       "analysis": null
     },
     {
@@ -2104,15 +2071,13 @@
       "inbound_score": 60,
       "attention_score": 52.7,
       "rank": 27,
-      "previous_rank": 21,
-      "rank_change": -6,
-      "attention_change": -9.6,
-      "change_score": 29.4,
-      "signals": [
-        "順位が6位下落"
-      ],
-      "priority_score": 45.71,
-      "retrieved_at": "2026-12-31T00:32:50+00:00",
+      "previous_rank": 27,
+      "rank_change": 0,
+      "attention_change": 0.0,
+      "change_score": 0.0,
+      "signals": [],
+      "priority_score": 36.89,
+      "retrieved_at": "2027-01-01T00:50:25+00:00",
       "analysis": null
     },
     {
@@ -2149,15 +2114,13 @@
       "inbound_score": 80,
       "attention_score": 52.5,
       "rank": 28,
-      "previous_rank": 38,
-      "rank_change": 10,
-      "attention_change": 12.3,
-      "change_score": 43.45,
-      "signals": [
-        "順位が10位上昇"
-      ],
-      "priority_score": 49.78,
-      "retrieved_at": "2026-12-31T00:32:57+00:00",
+      "previous_rank": 28,
+      "rank_change": 0,
+      "attention_change": 0.0,
+      "change_score": 0.0,
+      "signals": [],
+      "priority_score": 36.75,
+      "retrieved_at": "2027-01-01T00:50:31+00:00",
       "analysis": null
     },
     {
@@ -2194,17 +2157,16 @@
       "inbound_score": 100,
       "attention_score": 50.8,
       "rank": 29,
-      "previous_rank": 40,
-      "rank_change": 11,
-      "attention_change": 12.3,
-      "change_score": 63.45,
+      "previous_rank": 29,
+      "rank_change": 0,
+      "attention_change": 0.0,
+      "change_score": 20.0,
       "signals": [
-        "順位が11位上昇",
         "20日移動平均を上抜け",
         "3日連続上昇"
       ],
-      "priority_score": 54.59,
-      "retrieved_at": "2026-12-31T00:32:54+00:00",
+      "priority_score": 41.56,
+      "retrieved_at": "2027-01-01T00:50:28+00:00",
       "analysis": null
     },
     {
@@ -2241,15 +2203,13 @@
       "inbound_score": 80,
       "attention_score": 49.3,
       "rank": 30,
-      "previous_rank": 37,
-      "rank_change": 7,
-      "attention_change": 6.0,
-      "change_score": 26.5,
-      "signals": [
-        "順位が7位上昇"
-      ],
-      "priority_score": 42.46,
-      "retrieved_at": "2026-12-31T00:32:59+00:00",
+      "previous_rank": 30,
+      "rank_change": 0,
+      "attention_change": 0.0,
+      "change_score": 0.0,
+      "signals": [],
+      "priority_score": 34.51,
+      "retrieved_at": "2027-01-01T00:50:32+00:00",
       "analysis": null
     },
     {
@@ -2286,16 +2246,15 @@
       "inbound_score": 80,
       "attention_score": 45.4,
       "rank": 31,
-      "previous_rank": 27,
-      "rank_change": -4,
-      "attention_change": -7.4,
-      "change_score": 36.1,
+      "previous_rank": 31,
+      "rank_change": 0,
+      "attention_change": 0.0,
+      "change_score": 15.0,
       "signals": [
-        "順位が4位下落",
         "20日移動平均を上抜け"
       ],
-      "priority_score": 42.61,
-      "retrieved_at": "2026-12-31T00:32:57+00:00",
+      "priority_score": 36.28,
+      "retrieved_at": "2027-01-01T00:50:31+00:00",
       "analysis": null
     },
     {
@@ -2332,15 +2291,13 @@
       "inbound_score": 60,
       "attention_score": 44.8,
       "rank": 32,
-      "previous_rank": 26,
-      "rank_change": -6,
-      "attention_change": -8.8,
-      "change_score": 28.2,
-      "signals": [
-        "順位が6位下落"
-      ],
-      "priority_score": 39.82,
-      "retrieved_at": "2026-12-31T00:32:58+00:00",
+      "previous_rank": 32,
+      "rank_change": 0,
+      "attention_change": 0.0,
+      "change_score": 0.0,
+      "signals": [],
+      "priority_score": 31.36,
+      "retrieved_at": "2027-01-01T00:50:31+00:00",
       "analysis": null
     },
     {
@@ -2377,17 +2334,16 @@
       "inbound_score": 60,
       "attention_score": 44.6,
       "rank": 33,
-      "previous_rank": 30,
-      "rank_change": -3,
-      "attention_change": -4.8,
-      "change_score": 34.7,
+      "previous_rank": 33,
+      "rank_change": 0,
+      "attention_change": 0.0,
+      "change_score": 20.0,
       "signals": [
-        "順位が3位下落",
         "20日移動平均を上抜け",
         "5日連続上昇"
       ],
-      "priority_score": 41.63,
-      "retrieved_at": "2026-12-31T00:32:50+00:00",
+      "priority_score": 37.22,
+      "retrieved_at": "2027-01-01T00:50:25+00:00",
       "analysis": null
     },
     {
@@ -2424,13 +2380,13 @@
       "inbound_score": 100,
       "attention_score": 43.7,
       "rank": 34,
-      "previous_rank": 36,
-      "rank_change": 2,
-      "attention_change": -0.5,
-      "change_score": 5.75,
+      "previous_rank": 34,
+      "rank_change": 0,
+      "attention_change": 0.0,
+      "change_score": 0.0,
       "signals": [],
-      "priority_score": 32.31,
-      "retrieved_at": "2026-12-31T00:32:55+00:00",
+      "priority_score": 30.59,
+      "retrieved_at": "2027-01-01T00:50:29+00:00",
       "analysis": null
     },
     {
@@ -2467,16 +2423,15 @@
       "inbound_score": 60,
       "attention_score": 43.3,
       "rank": 35,
-      "previous_rank": 39,
-      "rank_change": 4,
-      "attention_change": 4.5,
-      "change_score": 31.75,
+      "previous_rank": 35,
+      "rank_change": 0,
+      "attention_change": 0.0,
+      "change_score": 15.0,
       "signals": [
-        "順位が4位上昇",
         "20日移動平均を上抜け"
       ],
-      "priority_score": 39.83,
-      "retrieved_at": "2026-12-31T00:32:58+00:00",
+      "priority_score": 34.81,
+      "retrieved_at": "2027-01-01T00:50:32+00:00",
       "analysis": null
     },
     {
@@ -2513,16 +2468,15 @@
       "inbound_score": 80,
       "attention_score": 42.9,
       "rank": 36,
-      "previous_rank": 31,
-      "rank_change": -5,
-      "attention_change": -5.6,
-      "change_score": 35.9,
+      "previous_rank": 36,
+      "rank_change": 0,
+      "attention_change": 0.0,
+      "change_score": 15.0,
       "signals": [
-        "順位が5位下落",
         "20日移動平均を上抜け"
       ],
-      "priority_score": 40.8,
-      "retrieved_at": "2026-12-31T00:32:55+00:00",
+      "priority_score": 34.53,
+      "retrieved_at": "2027-01-01T00:50:29+00:00",
       "analysis": null
     },
     {
@@ -2559,15 +2513,13 @@
       "inbound_score": 100,
       "attention_score": 42.5,
       "rank": 37,
-      "previous_rank": 34,
-      "rank_change": -3,
-      "attention_change": -3.8,
-      "change_score": 13.2,
-      "signals": [
-        "順位が3位下落"
-      ],
-      "priority_score": 33.71,
-      "retrieved_at": "2026-12-31T00:32:52+00:00",
+      "previous_rank": 37,
+      "rank_change": 0,
+      "attention_change": 0.0,
+      "change_score": 0.0,
+      "signals": [],
+      "priority_score": 29.75,
+      "retrieved_at": "2027-01-01T00:50:26+00:00",
       "analysis": null
     },
     {
@@ -2604,15 +2556,13 @@
       "inbound_score": 100,
       "attention_score": 41.4,
       "rank": 38,
-      "previous_rank": 42,
-      "rank_change": 4,
-      "attention_change": 3.4,
-      "change_score": 15.1,
-      "signals": [
-        "順位が4位上昇"
-      ],
-      "priority_score": 33.51,
-      "retrieved_at": "2026-12-31T00:32:55+00:00",
+      "previous_rank": 38,
+      "rank_change": 0,
+      "attention_change": 0.0,
+      "change_score": 0.0,
+      "signals": [],
+      "priority_score": 28.98,
+      "retrieved_at": "2027-01-01T00:50:30+00:00",
       "analysis": null
     },
     {
@@ -2649,15 +2599,13 @@
       "inbound_score": 100,
       "attention_score": 41.1,
       "rank": 39,
-      "previous_rank": 32,
-      "rank_change": -7,
-      "attention_change": -6.6,
-      "change_score": 27.4,
-      "signals": [
-        "順位が7位下落"
-      ],
-      "priority_score": 36.99,
-      "retrieved_at": "2026-12-31T00:32:58+00:00",
+      "previous_rank": 39,
+      "rank_change": 0,
+      "attention_change": 0.0,
+      "change_score": 0.0,
+      "signals": [],
+      "priority_score": 28.77,
+      "retrieved_at": "2027-01-01T00:50:31+00:00",
       "analysis": null
     },
     {
@@ -2694,15 +2642,13 @@
       "inbound_score": 80,
       "attention_score": 40.3,
       "rank": 40,
-      "previous_rank": 43,
-      "rank_change": 3,
-      "attention_change": 4.3,
-      "change_score": 13.95,
-      "signals": [
-        "順位が3位上昇"
-      ],
-      "priority_score": 32.39,
-      "retrieved_at": "2026-12-31T00:32:50+00:00",
+      "previous_rank": 40,
+      "rank_change": 0,
+      "attention_change": 0.0,
+      "change_score": 0.0,
+      "signals": [],
+      "priority_score": 28.21,
+      "retrieved_at": "2027-01-01T00:50:25+00:00",
       "analysis": null
     },
     {
@@ -2739,16 +2685,15 @@
       "inbound_score": 40,
       "attention_score": 36.5,
       "rank": 41,
-      "previous_rank": 33,
-      "rank_change": -8,
-      "attention_change": -11.0,
-      "change_score": 51.5,
+      "previous_rank": 41,
+      "rank_change": 0,
+      "attention_change": 0.0,
+      "change_score": 15.0,
       "signals": [
-        "順位が8位下落",
         "20日移動平均を上抜け"
       ],
-      "priority_score": 41.0,
-      "retrieved_at": "2026-12-31T00:32:57+00:00",
+      "priority_score": 30.05,
+      "retrieved_at": "2027-01-01T00:50:31+00:00",
       "analysis": null
     },
     {
@@ -2785,15 +2730,13 @@
       "inbound_score": 100,
       "attention_score": 36.2,
       "rank": 42,
-      "previous_rank": 46,
-      "rank_change": 4,
-      "attention_change": 6.5,
-      "change_score": 19.75,
-      "signals": [
-        "順位が4位上昇"
-      ],
-      "priority_score": 31.27,
-      "retrieved_at": "2026-12-31T00:32:56+00:00",
+      "previous_rank": 42,
+      "rank_change": 0,
+      "attention_change": 0.0,
+      "change_score": 0.0,
+      "signals": [],
+      "priority_score": 25.34,
+      "retrieved_at": "2027-01-01T00:50:30+00:00",
       "analysis": null
     },
     {
@@ -2830,15 +2773,13 @@
       "inbound_score": 100,
       "attention_score": 35.5,
       "rank": 43,
-      "previous_rank": 49,
-      "rank_change": 6,
-      "attention_change": 8.4,
-      "change_score": 27.6,
-      "signals": [
-        "順位が6位上昇"
-      ],
-      "priority_score": 33.13,
-      "retrieved_at": "2026-12-31T00:32:53+00:00",
+      "previous_rank": 43,
+      "rank_change": 0,
+      "attention_change": 0.0,
+      "change_score": 0.0,
+      "signals": [],
+      "priority_score": 24.85,
+      "retrieved_at": "2027-01-01T00:50:28+00:00",
       "analysis": null
     },
     {
@@ -2875,15 +2816,13 @@
       "inbound_score": 100,
       "attention_score": 35.1,
       "rank": 44,
-      "previous_rank": 35,
-      "rank_change": -9,
-      "attention_change": -10.6,
-      "change_score": 38.4,
-      "signals": [
-        "順位が9位下落"
-      ],
-      "priority_score": 36.09,
-      "retrieved_at": "2026-12-31T00:32:51+00:00",
+      "previous_rank": 44,
+      "rank_change": 0,
+      "attention_change": 0.0,
+      "change_score": 0.0,
+      "signals": [],
+      "priority_score": 24.57,
+      "retrieved_at": "2027-01-01T00:50:25+00:00",
       "analysis": null
     },
     {
@@ -2920,16 +2859,15 @@
       "inbound_score": 60,
       "attention_score": 31.5,
       "rank": 45,
-      "previous_rank": 41,
-      "rank_change": -4,
-      "attention_change": -6.7,
-      "change_score": 25.05,
+      "previous_rank": 45,
+      "rank_change": 0,
+      "attention_change": 0.0,
+      "change_score": 5.0,
       "signals": [
-        "順位が4位下落",
         "3日連続上昇"
       ],
-      "priority_score": 29.56,
-      "retrieved_at": "2026-12-31T00:32:56+00:00",
+      "priority_score": 23.55,
+      "retrieved_at": "2027-01-01T00:50:30+00:00",
       "analysis": null
     },
     {
@@ -2966,13 +2904,13 @@
       "inbound_score": 100,
       "attention_score": 31.2,
       "rank": 46,
-      "previous_rank": 44,
-      "rank_change": -2,
-      "attention_change": -2.4,
-      "change_score": 8.6,
+      "previous_rank": 46,
+      "rank_change": 0,
+      "attention_change": 0.0,
+      "change_score": 0.0,
       "signals": [],
-      "priority_score": 24.42,
-      "retrieved_at": "2026-12-31T00:32:50+00:00",
+      "priority_score": 21.84,
+      "retrieved_at": "2027-01-01T00:50:25+00:00",
       "analysis": null
     },
     {
@@ -3011,11 +2949,11 @@
       "rank": 47,
       "previous_rank": 47,
       "rank_change": 0,
-      "attention_change": 1.9,
-      "change_score": 2.85,
+      "attention_change": 0.0,
+      "change_score": 0.0,
       "signals": [],
-      "priority_score": 22.62,
-      "retrieved_at": "2026-12-31T00:32:54+00:00",
+      "priority_score": 21.77,
+      "retrieved_at": "2027-01-01T00:50:28+00:00",
       "analysis": null
     },
     {
@@ -3052,15 +2990,13 @@
       "inbound_score": 40,
       "attention_score": 27.6,
       "rank": 48,
-      "previous_rank": 45,
-      "rank_change": -3,
-      "attention_change": -2.1,
-      "change_score": 10.65,
-      "signals": [
-        "順位が3位下落"
-      ],
-      "priority_score": 22.52,
-      "retrieved_at": "2026-12-31T00:32:58+00:00",
+      "previous_rank": 48,
+      "rank_change": 0,
+      "attention_change": 0.0,
+      "change_score": 0.0,
+      "signals": [],
+      "priority_score": 19.32,
+      "retrieved_at": "2027-01-01T00:50:31+00:00",
       "analysis": null
     },
     {
@@ -3097,13 +3033,13 @@
       "inbound_score": 100,
       "attention_score": 24.9,
       "rank": 49,
-      "previous_rank": 48,
-      "rank_change": -1,
-      "attention_change": -3.5,
-      "change_score": 7.75,
+      "previous_rank": 49,
+      "rank_change": 0,
+      "attention_change": 0.0,
+      "change_score": 0.0,
       "signals": [],
-      "priority_score": 19.75,
-      "retrieved_at": "2026-12-31T00:32:53+00:00",
+      "priority_score": 17.43,
+      "retrieved_at": "2027-01-01T00:50:28+00:00",
       "analysis": null
     },
     {
@@ -3142,11 +3078,11 @@
       "rank": 50,
       "previous_rank": 50,
       "rank_change": 0,
-      "attention_change": -3.5,
-      "change_score": 5.25,
+      "attention_change": 0.0,
+      "change_score": 0.0,
       "signals": [],
-      "priority_score": 17.67,
-      "retrieved_at": "2026-12-31T00:32:54+00:00",
+      "priority_score": 16.1,
+      "retrieved_at": "2027-01-01T00:50:28+00:00",
       "analysis": null
     }
   ],
